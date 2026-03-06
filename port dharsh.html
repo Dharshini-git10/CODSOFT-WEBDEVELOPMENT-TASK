@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dharshini Portfolio</title>
+
+<style>
+
+/* General */
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family: Arial, sans-serif;
+}
+
+body{
+background:#f4f4f4;
+line-height:1.6;
+}
+
+/* Navbar */
+
+header{
+background:#111;
+color:white;
+padding:15px 0;
+position:fixed;
+width:100%;
+top:0;
+}
+
+nav{
+display:flex;
+justify-content:space-between;
+align-items:center;
+width:90%;
+margin:auto;
+}
+
+nav ul{
+display:flex;
+list-style:none;
+}
+
+nav ul li{
+margin-left:20px;
+}
+
+nav ul li a{
+color:white;
+text-decoration:none;
+font-weight:bold;
+}
+
+nav ul li a:hover{
+color:#00bcd4;
+}
+
+/* Hero Section */
+
+.hero{
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+text-align:center;
+background:linear-gradient(135deg,#00bcd4,#3f51b5);
+color:white;
+padding:20px;
+}
+
+.hero h1{
+font-size:45px;
+}
+
+.hero p{
+margin-top:10px;
+font-size:20px;
+}
+
+.hero button{
+margin-top:20px;
+padding:12px 25px;
+border:none;
+background:white;
+color:black;
+font-weight:bold;
+cursor:pointer;
+border-radius:5px;
+}
+
+/* Sections */
+
+section{
+padding:80px 10%;
+background:white;
+margin-top:40px;
+}
+
+section h2{
+text-align:center;
+margin-bottom:30px;
+}
+
+/* About */
+
+.about{
+text-align:center;
+max-width:700px;
+margin:auto;
+}
+
+/* Skills */
+
+.skills{
+display:flex;
+justify-content:center;
+gap:20px;
+flex-wrap:wrap;
+}
+
+.skill{
+background:#00bcd4;
+color:white;
+padding:10px 20px;
+border-radius:5px;
+}
+
+/* Projects */
+
+.projects{
+display:flex;
+gap:20px;
+justify-content:center;
+flex-wrap:wrap;
+}
+
+.project-card{
+background:#f4f4f4;
+padding:20px;
+border-radius:10px;
+width:250px;
+box-shadow:0 4px 10px rgba(0,0,0,0.2);
+}
+
+/* Contact */
+
+.contact{
+text-align:center;
+}
+
+.contact input,
+.contact textarea{
+width:80%;
+padding:10px;
+margin:10px;
+}
+
+.contact button{
+padding:10px 20px;
+background:#3f51b5;
+border:none;
+color:white;
+cursor:pointer;
+}
+
+/* Footer */
+
+footer{
+background:#111;
+color:white;
+text-align:center;
+padding:20px;
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+
+<nav>
+<h2>Dharshini</h2>
+
+<ul>
+<li><a href="#home">Home</a></li>
+<li><a href="#about">About</a></li>
+<li><a href="#skills">Skills</a></li>
+<li><a href="#projects">Projects</a></li>
+<li><a href="#contact">Contact</a></li>
+</ul>
+
+</nav>
+
+</header>
+
+<!-- Home -->
+
+<section class="hero" id="home">
+
+<div>
+
+<h1>Hello, I'm Dharshini</h1>
+
+<p>Student at SNS College of Engineering</p>
+
+<p>Career Path: Web Development</p>
+
+<p>Passionate about learning new technologies and building modern websites.</p>
+
+<button onclick="scrollToSection('about')">Learn More</button>
+
+</div>
+
+</section>
+
+<!-- About -->
+
+<section id="about">
+
+<h2>About Me</h2>
+
+<p class="about">
+
+I am Dharshini, a web development enthusiast studying at SNS College of Engineering.
+I enjoy learning new technologies and building responsive websites using HTML, CSS,
+and JavaScript. My goal is to become a skilled web developer and contribute to
+innovative digital solutions. I love exploring UI design and improving my coding
+skills through real-world projects.
+
+</p>
+
+</section>
+
+<!-- Skills -->
+
+<section id="skills">
+
+<h2>My Skills</h2>
+
+<div class="skills">
+
+<div class="skill">HTML</div>
+<div class="skill">CSS</div>
+<div class="skill">JavaScript</div>
+<div class="skill">Responsive Design</div>
+<div class="skill">UI Design</div>
+
+</div>
+
+</section>
+
+<!-- Projects -->
+
+<section id="projects">
+
+<h2>My Projects</h2>
+
+<div class="projects">
+
+<div class="project-card">
+<h3>Landing Page</h3>
+<p>Created a responsive landing page using HTML, CSS, and JavaScript.</p>
+</div>
+
+<div class="project-card">
+<h3>Calculator</h3>
+<p>Built a working calculator using JavaScript.</p>
+</div>
+
+<div class="project-card">
+<h3>Portfolio Website</h3>
+<p>A personal portfolio website to showcase my skills and projects.</p>
+</div>
+
+</div>
+
+</section>
+
+<!-- Contact -->
+
+<section id="contact" class="contact">
+
+<h2>Contact Me</h2>
+
+<input type="text" placeholder="Your Name">
+
+<br>
+
+<input type="email" placeholder="Your Email">
+
+<br>
+
+<textarea rows="5" placeholder="Your Message"></textarea>
+
+<br>
+
+<button onclick="sendMessage()">Send</button>
+
+</section>
+
+<footer>
+
+<p>© 2026 Dharshini | SNS College of Engineering | Web Developer</p>
+
+</footer>
+
+<script>
+
+function scrollToSection(id){
+
+document.getElementById(id).scrollIntoView({
+
+behavior:"smooth"
+
+});
+
+}
+
+function sendMessage(){
+
+alert("Message sent successfully!");
+
+}
+
+</script>
+
+</body>
+</html>
